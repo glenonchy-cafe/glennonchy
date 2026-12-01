@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Glenonchy Café — Menu</title>
+<meta name="theme-color" content="#1e2423">
+<meta name="description" content="Glenonchy Café menu: coffee, non-coffee, dimsum and bites. Taste of Nature.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cabin+Sketch:wght@400;700&family=Caveat:wght@500;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="glen.css?v=1">
+</head>
+<body>
+
+<header class="top">
+  <div class="brand">
+    <svg class="barn" viewBox="0 0 120 92" aria-hidden="true">
+      <path d="M10 40 L28 14 L60 4 L92 14 L110 40 L110 88 L10 88 Z" fill="#b5312a" stroke="#f3efe4" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M22 40 L98 40" stroke="#f3efe4" stroke-width="2"/>
+      <rect x="40" y="52" width="40" height="36" fill="#8e221d" stroke="#f3efe4" stroke-width="2.5"/>
+      <path d="M40 52 L80 88 M80 52 L40 88 M60 52 L60 88" stroke="#f3efe4" stroke-width="2"/>
+      <rect x="48" y="20" width="24" height="12" rx="1" fill="none" stroke="#f3efe4" stroke-width="2"/>
+    </svg>
+    <div>
+      <h1 class="wordmark">Glenonchy</h1>
+      <p class="tagline">Taste <span>of</span> Nature</p>
+    </div>
+  </div>
+</header>
+
+<nav class="tabs" aria-label="Menu sections">
+  <a href="#menu" data-tab="menu">Menu</a>
+  <a href="#coffee" data-tab="coffee">Coffee</a>
+  <a href="#noncoffee" data-tab="noncoffee">Non-Coffee</a>
+  <a href="#dimsum" data-tab="dimsum">Dimsum</a>
+  <a href="#bites" data-tab="bites">Bites</a>
+</nav>
+
+<main>
+  <section id="tab-menu" class="panel" hidden>
+    <a class="board" href="images/glen-blackboard.jpg" target="_blank" rel="noopener" aria-label="Open the full blackboard">
+      <img src="images/glen-blackboard.jpg" alt="Glen café blackboard menu: coffee creations, filter pour-over, seasons, delicious alternatives and smoothies with prices" width="1364" height="768">
+    </a>
+    <p class="hint">Tap the board to zoom · or pick a section below</p>
+    <div class="jump">
+      <a href="#coffee" class="jump-card"><span class="ico">☕</span><b>Coffee</b><small>Espresso · pour-over · seasons</small></a>
+      <a href="#noncoffee" class="jump-card"><span class="ico">🍓</span><b>Non-Coffee</b><small>Cocoa · tea · smoothies</small></a>
+      <a href="#dimsum" class="jump-card"><span class="ico">🥟</span><b>Dimsum</b><small>From the basket</small></a>
+      <a href="#bites" class="jump-card"><span class="ico">🥐</span><b>Bites</b><small>Something to nibble</small></a>
+    </div>
+  </section>
+
+  <section id="tab-list" class="panel" hidden></section>
+</main>
+
+<footer class="foot">
+  <svg class="kiwi" viewBox="0 0 120 70" aria-hidden="true">
+    <ellipse cx="62" cy="34" rx="30" ry="22" fill="#8a6a45" stroke="#f3efe4" stroke-width="2"/>
+    <circle cx="34" cy="24" r="10" fill="#8a6a45" stroke="#f3efe4" stroke-width="2"/>
+    <circle cx="31" cy="21" r="1.6" fill="#f3efe4"/>
+    <path d="M25 26 Q12 34 4 48" fill="none" stroke="#e9d9a8" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M56 54 L52 66 M52 66 L46 67 M52 66 L56 68 M70 54 L72 66 M72 66 L66 67 M72 66 L77 68" stroke="#f3efe4" stroke-width="2" stroke-linecap="round" fill="none"/>
+    <circle cx="100" cy="56" r="11" fill="#7bab3a" stroke="#f3efe4" stroke-width="2"/>
+    <circle cx="100" cy="56" r="6" fill="#c9df8f"/>
+    <circle cx="100" cy="56" r="1.8" fill="#f3efe4"/>
+  </svg>
+  <p class="foot-line">Taste of Nature</p>
+  <p class="foot-small">Prices in Thai Baht</p>
+</footer>
+
+<script src="glen.js?v=1"></script>
+</body>
+</html>

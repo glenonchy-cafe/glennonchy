@@ -1,0 +1,296 @@
+{
+  "_note": "Prices in THB, copied from the Glen blackboard. 'hot' / 'cold' = hot and iced price (only where the board has a Hot/Cold column). 'check': true marks a line Claude could not read for sure on the board. 'placeholder': true items are dummies until the real list arrives.",
+  "tabs": {
+    "coffee": {
+      "title": "Coffee",
+      "intro": "Espresso drinks, slow pour-over and seasonal sparklers.",
+      "sections": [
+        {
+          "title": "Coffee creations",
+          "items": [
+            {
+              "name": "Espresso shot",
+              "price": "45 / 55",
+              "check": true
+            },
+            {
+              "name": "Iced espresso",
+              "price": 55
+            },
+            {
+              "name": "Macchiato / Piccolo",
+              "price": 75
+            },
+            {
+              "name": "Con panna",
+              "price": 65
+            },
+            {
+              "name": "Dirty coffee",
+              "price": 80
+            },
+            {
+              "name": "Almond affogato",
+              "price": 100,
+              "note": "2 scoops"
+            },
+            {
+              "name": "Es-Yen",
+              "price": 70
+            }
+          ]
+        },
+        {
+          "title": "Classics",
+          "items": [
+            {
+              "name": "Americano",
+              "hot": 65,
+              "cold": 65
+            },
+            {
+              "name": "Lungo",
+              "hot": 65,
+              "cold": 65
+            },
+            {
+              "name": "Cappuccino",
+              "hot": 70,
+              "cold": 70
+            },
+            {
+              "name": "Caffè latte",
+              "hot": 70,
+              "cold": 70
+            },
+            {
+              "name": "Flat white",
+              "hot": 75,
+              "cold": 75
+            },
+            {
+              "name": "Caffè mocha",
+              "hot": 75,
+              "cold": 75
+            },
+            {
+              "name": "Caramel macchiato",
+              "hot": 75,
+              "cold": 85
+            },
+            {
+              "name": "Matcha espresso",
+              "price": 105
+            }
+          ]
+        },
+        {
+          "title": "Filter pour-over",
+          "items": [
+            {
+              "name": "Hot drip",
+              "price": 90
+            },
+            {
+              "name": "Cold drip on ice",
+              "price": 100
+            }
+          ]
+        },
+        {
+          "title": "Seasons",
+          "items": [
+            {
+              "name": "Iced orange / apple espresso",
+              "price": 90
+            },
+            {
+              "name": "Espresso cola / mojito",
+              "price": 110
+            },
+            {
+              "name": "Lemon sparkling espresso",
+              "price": 85
+            },
+            {
+              "name": "Lemon espresso",
+              "price": 80
+            }
+          ]
+        },
+        {
+          "title": "Extra",
+          "items": [
+            {
+              "name": "Add shot",
+              "price": "+20"
+            },
+            {
+              "name": "Frappe / honey",
+              "price": "+20 / +20"
+            },
+            {
+              "name": "Manual process",
+              "price": "+20"
+            }
+          ]
+        }
+      ],
+      "footer": "Customize your drink: choose the bean to brew. Classic or fruity taste note, single origin or house blend."
+    },
+    "noncoffee": {
+      "title": "Non-Coffee",
+      "intro": "Chocolate, matcha, teas and fresh fruit smoothies.",
+      "sections": [
+        {
+          "title": "Delicious alternatives",
+          "items": [
+            {
+              "name": "Chocolate · Cocoa",
+              "price": "100/90 · 120/95",
+              "check": true
+            },
+            {
+              "name": "Matcha latte",
+              "price": 95
+            },
+            {
+              "name": "Strawberry milk",
+              "price": 80
+            },
+            {
+              "name": "Black tea",
+              "price": 65
+            },
+            {
+              "name": "Milk tea",
+              "price": 75
+            },
+            {
+              "name": "Lemon tea",
+              "price": 85
+            },
+            {
+              "name": "Iced lemon / honey",
+              "price": "70 / 80"
+            }
+          ]
+        },
+        {
+          "title": "Smoothies",
+          "items": [
+            {
+              "name": "Strawberry / Blueberry",
+              "price": 100
+            },
+            {
+              "name": "Mojito",
+              "price": 100
+            },
+            {
+              "name": "Tangmo (watermelon)",
+              "price": 100
+            }
+          ]
+        }
+      ],
+      "sweetness": [
+        {
+          "label": "No sugar",
+          "ml": "0%"
+        },
+        {
+          "label": "Light",
+          "ml": "10 ml"
+        },
+        {
+          "label": "50%",
+          "ml": "15 ml"
+        },
+        {
+          "label": "Original",
+          "ml": "18 ml",
+          "default": true
+        },
+        {
+          "label": "Extra",
+          "ml": "20 ml"
+        }
+      ]
+    },
+    "dimsum": {
+      "title": "Dimsum",
+      "intro": "Steamed and fried, fresh from the basket.",
+      "placeholder": true,
+      "sections": [
+        {
+          "title": "Steamed",
+          "items": [
+            {
+              "name": "Dimsum item 1",
+              "price": "—",
+              "placeholder": true
+            },
+            {
+              "name": "Dimsum item 2",
+              "price": "—",
+              "placeholder": true
+            },
+            {
+              "name": "Dimsum item 3",
+              "price": "—",
+              "placeholder": true
+            }
+          ]
+        },
+        {
+          "title": "Fried",
+          "items": [
+            {
+              "name": "Dimsum item 4",
+              "price": "—",
+              "placeholder": true
+            },
+            {
+              "name": "Dimsum item 5",
+              "price": "—",
+              "placeholder": true
+            }
+          ]
+        }
+      ]
+    },
+    "bites": {
+      "title": "Bites",
+      "intro": "Bakes, toasts and small plates to go with your cup.",
+      "placeholder": true,
+      "sections": [
+        {
+          "title": "Bites",
+          "items": [
+            {
+              "name": "Bite item 1",
+              "price": "—",
+              "placeholder": true
+            },
+            {
+              "name": "Bite item 2",
+              "price": "—",
+              "placeholder": true
+            },
+            {
+              "name": "Bite item 3",
+              "price": "—",
+              "placeholder": true
+            },
+            {
+              "name": "Bite item 4",
+              "price": "—",
+              "placeholder": true
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
